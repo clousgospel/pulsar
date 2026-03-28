@@ -1,0 +1,41 @@
+# Build and OS Files
+build/
+build_cc/
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
+compile_commands.json
+.DS_Store
+
+# Binaries and Object Files
+*.o
+*.obj
+*.exe
+*.out
+pulsar
+
+# IDE Settings
+.vscode/
+.vs/
+.clangd/
+
+# Data Files (Genomes, Fastq, BAM)
+samples/
+*.fastq
+*.fq
+*.fq.gz
+*.fastq.gz
+*.fasta
+*.fa
+*.fa.gz
+*.bam
+*.bai
+*.sam
+
+# QC reports
+multiqc*
+qualimap*
+picard*
+flagstat*
+stats*
